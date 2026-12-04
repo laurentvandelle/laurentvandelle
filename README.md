@@ -10,7 +10,7 @@ My belief: **anyone can build their own custom tools now.** I just help you get 
 
 ### [boilerlift](https://github.com/laurentvandelle/boilerlift) — ★ <!--stars:laurentvandelle/boilerlift-->1<!--/stars--> · creator
 
-Write n8n workflows in TypeScript, test them, and lift them from dev to prod. Code is the source. n8n is the runtime.
+Build n8n workflows with AI in minutes
 
 `n8n` `workflow-as-code` `TypeScript` `workflow automation`
 
