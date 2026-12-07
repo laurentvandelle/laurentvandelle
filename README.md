@@ -8,7 +8,7 @@ My belief: **anyone can build their own custom tools now.** I just help you get 
 
 ## 🔭 What I'm working on
 
-### [boilerlift](https://github.com/laurentvandelle/boilerlift) — ★ <!--stars:laurentvandelle/boilerlift-->1<!--/stars--> · creator
+### [boilerlift](https://github.com/laurentvandelle/boilerlift) — ★ <!--stars:laurentvandelle/boilerlift-->2<!--/stars--> · creator
 
 Build n8n workflows with AI in minutes
 
